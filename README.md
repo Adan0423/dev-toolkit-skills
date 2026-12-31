@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/brand/agentstack-banner.png" width="100%" alt="AgentStack: pulpo a la izquierda, marca al centro y agente a la derecha. Skills, Prompts, AI Toolkits.">
+  <img src="assets/brand/agentstack-banner.png" width="100%" alt="Mascota fantasma a la izquierda, pulpo y agente al centro, marca AgentStack a la derecha.">
 </p>
 
 <p align="center"><em>Elegí un pulpo porque representa la inteligencia, la versatilidad y la capacidad de ejecutar múltiples tareas, características relacionadas con AgentStack.</em></p>
