@@ -1,4 +1,8 @@
-# Guía Rápida de Instalación
+# AgentStack · Guía Rápida de Instalación
+
+Instala skills de AgentStack en el agente o proyecto donde las necesites. [Explora el
+catálogo interactivo](https://adan0423.github.io/dev-toolkit-skills/) para encontrar la
+skill adecuada antes de instalarla.
 
 > **Diferenciación clave**
 > 
@@ -48,3 +52,27 @@ El agente debería detectar la skill automáticamente al invocarla por su `name`
 ## 5. Uso
 
 Una vez instalada, actívala **por descripción o nombre**. Ejemplo: *"Usa skill-creator para crear una nueva skill para X"*. La mayoría se activan por **triggers** definidos en su `description`.
+
+### Selector dinámico `skill-router`
+
+Instala el router una sola vez en el agente o proyecto. Desde la raíz del repositorio:
+
+```bash
+# Para un agente que lee skills globales
+unzip SKILL/skill-router.zip -d "$HOME/.agents/skills"
+
+# O solo para el proyecto actual
+unzip SKILL/skill-router.zip -d .agents/skills
+```
+
+Después de recargar las skills del agente, invócalo con una tarea:
+
+```text
+Usa $skill-router para resolver esta necesidad: [tu tarea]
+```
+
+En cada invocación, el router consulta el catálogo remoto, lee únicamente el `SKILL.md`
+seleccionado y aplica esas instrucciones a la tarea actual. No descarga ni instala los
+especialistas en el proyecto. Requiere acceso al repositorio público; si no hay conexión,
+usa el catálogo incluido como índice local y necesita que la fuente de la skill esté en
+un checkout local para poder cargar sus instrucciones.

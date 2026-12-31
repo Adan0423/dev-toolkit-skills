@@ -1,15 +1,28 @@
-# 🧰 dev-toolkit-skills
+<table>
+  <tr>
+    <td width="30%" align="center"><img src="assets/brand/agentstack-octopus.png" width="240" alt="Pulpo AgentStack, una mascota versátil con el símbolo de tres capas"></td>
+    <td width="40%" align="center"><h1>AgentStack</h1><strong>Skills · Prompts · AI Toolkits</strong><br><em>Build smarter AI agents.</em></td>
+    <td width="30%" align="center"><img src="assets/brand/agentstack-mascot.png" width="240" alt="Agente AgentStack con libros de Skills, Prompts y AI Toolkits"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Mascota · pulpo</strong><br>Elegí un pulpo porque representa la inteligencia, la versatilidad y la capacidad de ejecutar múltiples tareas, características relacionadas con AgentStack.</td>
+    <td align="center">Una biblioteca open source de skills, prompts y herramientas reutilizables para agentes de IA.</td>
+    <td align="center"><strong>Agente asistente</strong><br>Representa las herramientas que ayudan a los agentes a resolver tareas.</td>
+  </tr>
+</table>
 
+[🌐 Abrir AgentStack](https://adan0423.github.io/dev-toolkit-skills/) · [📚 Ver la guía de instalación](docs/install/quickstart.md) · [🎨 Paletas profesionales](docs/skills/color-palettes.md)
 
-[Paletas profesionales: nueva skill y guía de uso](docs/skills/color-palettes.md).
+### Qué contiene y cómo ayuda
 
-> Toolkit personal de **skills**, **paquetes** y **prompts** reutilizables para agentes de IA.
-> Extraídos y depurados desde proyectos reales: portafolio-svelte, TabulaSapiens, tienda-dropshipping, wix, apps Android/desktop.
-
-[🌐 Catálogo interactivo de skills](site/index.html) · Busca por necesidad, filtra por categoría y copia prompts listos para usar.
+- **111 skills fuente** organizadas por especialidad, con guías y referencias.
+- **65 paquetes listos para usar** en formatos `.skill` y `.zip`.
+- **68 prompts reutilizables** para tareas de agentes y creación de contenido.
+- Un **catálogo interactivo** para buscar, filtrar y copiar instrucciones.
+- `skill-router`, un selector que consulta el catálogo y recomienda skills según la tarea.
 
 [![skills](https://img.shields.io/badge/skills-111-blue?style=flat-square)](docs/skills/skill-packages.md)
-[![packages](https://img.shields.io/badge/SKILL%2F-64%20paquetes-purple?style=flat-square)](SKILL/)
+[![packages](https://img.shields.io/badge/SKILL%2F-65%20paquetes-purple?style=flat-square)](SKILL/)
 [![source](https://img.shields.io/badge/skills%2F-111%20fuente-green?style=flat-square)](skills/)
 [![prompts](https://img.shields.io/badge/prompts-68-orange?style=flat-square)](prompts/)
 
@@ -17,11 +30,16 @@
 
 ## 🌐 Catálogo Interactivo
 
-El sitio está en [`site/`](site/) y el catálogo se genera desde los `SKILL.md` fuente:
+El [sitio publicado](https://adan0423.github.io/dev-toolkit-skills/) permite explorar las skills
+por necesidad, filtrar por categoría y copiar prompts. El código está en [`site/`](site/) y
+el catálogo se genera desde los `SKILL.md` fuente:
 
 ```bash
 node scripts/build_site_catalog.js
 ```
+
+Este comando también actualiza el catálogo offline del router. Después de cambiar skills,
+reconstruye su paquete descargable con `python scripts/package_skill.py skills/meta/skill-router`.
 
 Abre `site/index.html` para explorar sin instalar dependencias. Para publicarlo, configura
 GitHub Pages con **Settings → Pages → Source: GitHub Actions**. Después, cada push a
@@ -34,7 +52,7 @@ adecuada según la tarea y el stack, y evita cargar especialistas innecesarios.
 
 ## 🎯 ¿Qué es esto?
 
-Un repositorio de skills de agente organizadas **por categoría de stack**, no por proyecto de origen. Cada skill es un patrón reutilizable que se activa en cualquier proyecto futuro con el mismo stack.
+Las skills se organizan **por categoría de stack**, no por proyecto de origen. Cada una reúne instrucciones reutilizables para aplicar en proyectos futuros con necesidades similares.
 
 ### 📦 Las dos capas del repo
 
@@ -181,8 +199,8 @@ La mayoría se dispara automáticamente por los **triggers** definidos en su `de
 |---|---|
 | 📖 **[Guía de Instalación](docs/install/quickstart.md)** | Instalación, formatos, uso, verificación |
 | 📋 **[Índice de Documentación](docs/INDEX.md)** | Mapa completo de la documentación |
-| 🎁 **[Paquetes `SKILL/`](docs/skills/skill-packages.md)** | 64 paquetes · qué hace, funciones, casos de uso, entornos |
-| 🛠️ **[Skills fuente `skills/`](docs/skills/source-skills.md)** | 110 skills · desarrollo, pruebas, referencias |
+| 🎁 **[Paquetes `SKILL/`](docs/skills/skill-packages.md)** | 65 paquetes · qué hace, funciones, casos de uso, entornos |
+| 🛠️ **[Skills fuente `skills/`](docs/skills/source-skills.md)** | 111 skills · desarrollo, pruebas, referencias |
 | 💬 **[Prompts](docs/prompts/README.md)** | 68 prompts reutilizables |
 | 🗂️ **[docs_structure.json](docs_structure.json)** | Índice documental para cargar en otros proyectos |
 
@@ -190,7 +208,7 @@ La mayoría se dispara automáticamente por los **triggers** definidos en su `de
 
 ## 🎁 Paquetes Listos para Usar (`SKILL/`)
 
-**64 paquetes** = **57 nombres de skill** (13 `.skill` y 50 `.zip`).
+**65 archivos de paquete**: 13 `.skill` y 52 `.zip`.
 
 | Categoría fuente | Paquetes |
 |---|:---:|
@@ -227,13 +245,13 @@ La mayoría se dispara automáticamente por los **triggers** definidos en su `de
 | [`web-ui-ux-frontend-architect`](SKILL/web-ui-ux-frontend-architect.zip) | Arquitecto UI/UX web completo con QA | Multi-framework |
 | [`mcp-builder`](SKILL/mcp-builder.zip) | Construye servidores MCP (Python/TS) | Python, Node/TS |
 
-📖 **[Ver los 64 paquetes con detalle (qué hace, funciones, casos de uso) →](docs/skills/skill-packages.md)**
+📖 **[Ver los 65 paquetes con detalle (qué hace, funciones, casos de uso) →](docs/skills/skill-packages.md)**
 
 ---
 
 ## 🛠️ Skills Fuente (`skills/`) — Desarrollo y Pruebas
 
-**110 skills únicas**, contando todos los `SKILL.md` y especialistas anidados.
+**111 skills únicas**, contando todos los `SKILL.md` y especialistas anidados.
 
 | Categoría | Skills |
 |---|:---:|
@@ -254,7 +272,7 @@ La mayoría se dispara automáticamente por los **triggers** definidos en su `de
 | `quality/` | 5 |
 | `security/` | 1 |
 
-📖 **[Ver las 110 con detalle →](docs/skills/source-skills.md)**
+📖 **[Ver las 111 con detalle →](docs/skills/source-skills.md)**
 
 ---
 
@@ -284,11 +302,10 @@ Los cuatro prompts de repositorio:
 
 | Métrica | Total |
 |---|:---:|
-| 📦 Paquetes en `SKILL/` | 64 (13 `.skill` + 51 `.zip`) |
-| 🎁 Nombres de skill en `SKILL/` | 57 |
-| 🛠️ Skills únicas en `skills/` (incluye especialistas anidados) | 110 |
+| 📦 Paquetes en `SKILL/` | 65 (13 `.skill` + 52 `.zip`) |
+| 🛠️ Skills únicas en `skills/` (incluye especialistas anidados) | 111 |
 | 💬 Prompts | 68 |
-| **Total nombres únicos del repo** | **110** |
+| **Total skills fuente** | **111** |
 | 🆕 Skills recuperadas de paquetes en esta auditoría | 34 |
 
 </details>
@@ -342,7 +359,7 @@ Al añadir una skill:
 
 <div align="center">
 
-**[⬆ Volver arriba](#-dev-toolkit-skills)**
+**[⬆ Volver arriba](#agentstack)**
 
 Hecho con 🧰 para construir agentes más capaces
 

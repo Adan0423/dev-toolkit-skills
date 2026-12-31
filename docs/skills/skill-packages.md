@@ -1,9 +1,9 @@
-# Skills Listas para Usar (`SKILL/`)
+# AgentStack · Skills Listas para Usar (`SKILL/`)
 
 
 [Paletas profesionales: nueva skill y guía de uso](color-palettes.md).
 
-> **64 paquetes** (13 `.skill` + 50 `.zip`) representan **57 nombres de skill**.
+> **65 paquetes listos para usar**: 13 `.skill` y 52 `.zip`.
 > [Conciliación fuente/paquetes y variantes](organization-review.md). Las tablas detalladas inferiores conservan el catálogo histórico; consulta el manifiesto para todas las entradas actuales.
 
 > ℹ️ La versión antigua y corrupta `humanizer.zip` fue eliminada; usa **`humanizer-2.9.1.zip`**.
@@ -16,7 +16,11 @@ Consulta los [siete paquetes de familias selectivas](family-skills.md).
 
 [Nuevo paquete de bases de datos y seguridad](database-engineering.md).
 
-## Nueva adición: SEO y GEO profesional
+## Nuevas adiciones
+
+[`skill-router.zip`](../../SKILL/skill-router.zip) instala el selector dinámico. Consulta
+el catálogo JSON del repositorio al invocarse y carga solo las instrucciones de la skill
+elegida; no instala especialistas en el proyecto.
 
 Nueva adición Odoo (30 de septiembre de 2026):
 [`odoo-specialist.zip`](../../SKILL/odoo-specialist.zip). Skill de desarrollo, configuración,
