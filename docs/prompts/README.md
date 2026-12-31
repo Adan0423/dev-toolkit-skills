@@ -1,4 +1,4 @@
-# Prompts Disponibles
+# Prompts de AgentStack
 
 > 68 prompts: 64 de creación visual, edición y web, más cuatro de repositorio.
 

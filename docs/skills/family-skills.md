@@ -3,7 +3,7 @@
 Se añadieron siete skills principales y 34 especialidades internas. Cada entrada
 elige el modo que corresponde a la tarea y lee solo su guía inicial; carga recursos
 adicionales cuando la implementación los necesita. Las 95 fuentes anteriores se
-conservan: ahora hay 110 SKILL.md y 64 paquetes; marketing añade además seis fuentes individuales.
+conservan: ahora hay 111 `SKILL.md` y 65 paquetes; marketing añade además seis fuentes individuales.
 
 | Familia | Especialidades | Paquete |
 |---|---|---|

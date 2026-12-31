@@ -1,4 +1,4 @@
-# Skills Fuente para Desarrollo y Pruebas (`skills/`)
+# AgentStack · Skills Fuente para Desarrollo y Pruebas (`skills/`)
 
 
 [Paletas profesionales: nueva skill y guía de uso](color-palettes.md).

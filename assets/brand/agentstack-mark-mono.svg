@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">AgentStack monochrome icon</title>
+  <path d="m64 72 48 25-48 24-48-24 48-25Z" fill="#10233F"/>
+  <path d="m64 60 48 25-48 24-48-24 48-25Z" fill="#10233F"/>
+  <path d="m64 48 48 25-48 24-48-24 48-25Z" fill="#10233F"/>
+  <path d="m27 81 25-61c4-10 20-10 24 0l25 61H82L64 43 46 81H27Z" fill="#10233F"/>
+  <path d="M48 63h32" stroke="#10233F" stroke-linecap="round" stroke-width="7"/>
+</svg>
