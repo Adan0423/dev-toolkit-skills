@@ -1,15 +1,8 @@
-<table>
-  <tr>
-    <td width="30%" align="center"><img src="assets/brand/agentstack-octopus.png" width="240" alt="Pulpo AgentStack, una mascota versátil con el símbolo de tres capas"></td>
-    <td width="40%" align="center"><h1>AgentStack</h1><strong>Skills · Prompts · AI Toolkits</strong><br><em>Build smarter AI agents.</em></td>
-    <td width="30%" align="center"><img src="assets/brand/agentstack-mascot.png" width="240" alt="Agente AgentStack con libros de Skills, Prompts y AI Toolkits"></td>
-  </tr>
-  <tr>
-    <td align="center"><strong>Mascota · pulpo</strong><br>Elegí un pulpo porque representa la inteligencia, la versatilidad y la capacidad de ejecutar múltiples tareas, características relacionadas con AgentStack.</td>
-    <td align="center">Una biblioteca open source de skills, prompts y herramientas reutilizables para agentes de IA.</td>
-    <td align="center"><strong>Agente asistente</strong><br>Representa las herramientas que ayudan a los agentes a resolver tareas.</td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/brand/agentstack-banner.png" width="100%" alt="Mascota fantasma a la izquierda, pulpo y agente al centro, marca AgentStack a la derecha.">
+</p>
+
+<p align="center"><em>Elegí un pulpo porque representa la inteligencia, la versatilidad y la capacidad de ejecutar múltiples tareas, características relacionadas con AgentStack.</em></p>
 
 [🌐 Abrir AgentStack](https://adan0423.github.io/dev-toolkit-skills/) · [📚 Ver la guía de instalación](docs/install/quickstart.md) · [🎨 Paletas profesionales](docs/skills/color-palettes.md)
 
