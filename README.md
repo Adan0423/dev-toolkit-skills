@@ -1,22 +1,17 @@
-# AgentStack
-
-<p align="center">
-  <img src="assets/brand/agentstack-wordmark-light.svg" width="760" alt="AgentStack — Skills · Prompts · AI Toolkits. Build smarter AI agents.">
-</p>
-
-**AgentStack** es una biblioteca open source de skills, prompts y herramientas reutilizables para agentes de IA. Explora el catálogo, encuentra instrucciones según tu tarea y usa el `skill-router` para seleccionar la skill adecuada sin instalar especialistas que no necesitas.
+<table>
+  <tr>
+    <td width="30%" align="center"><img src="assets/brand/agentstack-octopus.png" width="240" alt="Pulpo AgentStack, una mascota versátil con el símbolo de tres capas"></td>
+    <td width="40%" align="center"><h1>AgentStack</h1><strong>Skills · Prompts · AI Toolkits</strong><br><em>Build smarter AI agents.</em></td>
+    <td width="30%" align="center"><img src="assets/brand/agentstack-mascot.png" width="240" alt="Agente AgentStack con libros de Skills, Prompts y AI Toolkits"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Mascota · pulpo</strong><br>Elegí un pulpo porque representa la inteligencia, la versatilidad y la capacidad de ejecutar múltiples tareas, características relacionadas con AgentStack.</td>
+    <td align="center">Una biblioteca open source de skills, prompts y herramientas reutilizables para agentes de IA.</td>
+    <td align="center"><strong>Agente asistente</strong><br>Representa las herramientas que ayudan a los agentes a resolver tareas.</td>
+  </tr>
+</table>
 
 [🌐 Abrir AgentStack](https://adan0423.github.io/dev-toolkit-skills/) · [📚 Ver la guía de instalación](docs/install/quickstart.md) · [🎨 Paletas profesionales](docs/skills/color-palettes.md)
-
-## 🎨 Identidad visual
-
-| Wordmark horizontal · fondo claro | Wordmark horizontal · fondo oscuro |
-|---|---|
-| <img src="assets/brand/agentstack-wordmark-light.svg" width="420" alt="AgentStack sobre fondo claro"> | <img src="assets/brand/agentstack-wordmark-dark.svg" width="420" alt="AgentStack sobre fondo oscuro"> |
-
-| Símbolo independiente · color | Silueta monocromática |
-|---|---|
-| <img src="assets/brand/agentstack-mark.svg" width="112" alt="Símbolo de AgentStack a color"> | <img src="assets/brand/agentstack-mark-mono.svg" width="112" alt="Símbolo monocromático de AgentStack"> |
 
 ### Qué contiene y cómo ayuda
 
