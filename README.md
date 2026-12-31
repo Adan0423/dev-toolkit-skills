@@ -6,10 +6,29 @@
 > Toolkit personal de **skills**, **paquetes** y **prompts** reutilizables para agentes de IA.
 > Extraídos y depurados desde proyectos reales: portafolio-svelte, TabulaSapiens, tienda-dropshipping, wix, apps Android/desktop.
 
-[![skills](https://img.shields.io/badge/skills-110-blue?style=flat-square)](docs/skills/skill-packages.md)
+[🌐 Catálogo interactivo de skills](site/index.html) · Busca por necesidad, filtra por categoría y copia prompts listos para usar.
+
+[![skills](https://img.shields.io/badge/skills-111-blue?style=flat-square)](docs/skills/skill-packages.md)
 [![packages](https://img.shields.io/badge/SKILL%2F-64%20paquetes-purple?style=flat-square)](SKILL/)
-[![source](https://img.shields.io/badge/skills%2F-110%20fuente-green?style=flat-square)](skills/)
+[![source](https://img.shields.io/badge/skills%2F-111%20fuente-green?style=flat-square)](skills/)
 [![prompts](https://img.shields.io/badge/prompts-68-orange?style=flat-square)](prompts/)
+
+---
+
+## 🌐 Catálogo Interactivo
+
+El sitio está en [`site/`](site/) y el catálogo se genera desde los `SKILL.md` fuente:
+
+```bash
+node scripts/build_site_catalog.js
+```
+
+Abre `site/index.html` para explorar sin instalar dependencias. Para publicarlo, configura
+GitHub Pages con **Settings → Pages → Source: GitHub Actions**. Después, cada push a
+`main` publica el sitio automáticamente.
+
+La skill [`skill-router`](skills/meta/skill-router/SKILL.md) ayuda a elegir la skill más
+adecuada según la tarea y el stack, y evita cargar especialistas innecesarios.
 
 ---
 
