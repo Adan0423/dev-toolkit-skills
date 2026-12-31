@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 280" role="img" aria-labelledby="title desc">
-  <title id="title">AgentStack</title>
-  <desc id="desc">Skills · Prompts · AI Toolkits. Build smarter AI agents.</desc>
-  <rect width="680" height="280" rx="28" fill="#F4F7FC"/>
-  <text x="340" y="112" text-anchor="middle" fill="#0B1C35" font-family="Space Grotesk, Inter, Arial, sans-serif" font-size="77" font-weight="700" letter-spacing="-3">AgentStack</text>
-  <text x="340" y="164" text-anchor="middle" fill="#2467D8" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="600" letter-spacing="1.1">Skills · Prompts · AI Toolkits</text>
-  <text x="340" y="211" text-anchor="middle" fill="#61738D" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="500">Build smarter AI agents.</text>
-</svg>

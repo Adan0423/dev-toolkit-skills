@@ -1,10 +1,6 @@
-<table>
-  <tr>
-    <td width="20%" align="center"><img src="assets/brand/agentstack-octopus.png" width="170" alt="Pulpo AgentStack"></td>
-    <td width="60%" align="center"><img src="assets/brand/agentstack-wordmark-light.svg" width="520" alt="AgentStack · Skills · Prompts · AI Toolkits · Build smarter AI agents"></td>
-    <td width="20%" align="center"><img src="assets/brand/agentstack-mascot.png" width="170" alt="Agente AgentStack con libros de Skills, Prompts y AI Toolkits"></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/brand/agentstack-banner.png" width="100%" alt="AgentStack: pulpo a la izquierda, marca al centro y agente a la derecha. Skills, Prompts, AI Toolkits.">
+</p>
 
 <p align="center"><em>Elegí un pulpo porque representa la inteligencia, la versatilidad y la capacidad de ejecutar múltiples tareas, características relacionadas con AgentStack.</em></p>
 
