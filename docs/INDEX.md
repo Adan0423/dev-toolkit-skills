@@ -9,10 +9,12 @@ Guías de instalación, uso y referencia de las skills y prompts de AgentStack.
 
 ## 🚀 Inicio Rápido
 
+- [Catálogo y `skill-router`](skills/catalog-and-router.md) — Explorar y seleccionar skills; actualizar el catálogo web.
 - [Guía de Instalación](install/quickstart.md) — Cómo instalar skills (`.skill`, `.zip`) y cuándo usar `SKILL/` vs `skills/`
 
 ## 🧠 Skills
 
+- [Skills destacadas](skills/featured-skills.md) — Ejemplos prácticos por tipo de tarea.
 - [Bases de datos: modelado y seguridad](skills/database-engineering.md) — SQL/NoSQL, migraciones, permisos y MCP compatible.
 
 - [Marketing profesional](skills/marketing-skills.md) — Estrategia, contenido, Meta Ads, Google Ads, TikTok Ads y medición.
@@ -30,6 +32,7 @@ Guías de instalación, uso y referencia de las skills y prompts de AgentStack.
 
 ## 🗂️ Archivos de Referencia
 
+- [Guía para contribuir](contributing.md) — Estructura, convenciones y mantenimiento
 - [README Principal](../README.md) — Vista general del repositorio
 - [docs_structure.json](../docs_structure.json) — Índice documental para carga en otros proyectos
 - [skills-lock.json](../skills-lock.json) — Lockfile de skills
